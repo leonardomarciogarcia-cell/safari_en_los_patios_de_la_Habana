@@ -1,0 +1,35 @@
+╔════════════════════════════════════════════════════════╗
+║   📁 CARPETA DE VIDEOS — Exploradores de Animales      ║
+╚════════════════════════════════════════════════════════╝
+
+Aquí van TODOS los videos del proyecto.
+
+FORMATOS ACEPTADOS:
+  ✅ .mp4  (recomendado, mejor compatibilidad)
+  ✅ .webm (alternativa eficiente)
+  ❌ Evitar: .avi, .mov (poca compatibilidad web)
+
+PASOS PARA AGREGAR UN VIDEO:
+  1. Copia tu video dentro de ESTA carpeta (mis_videos)
+     Ejemplo: expedicion_mayo.mp4
+
+  2. Abre el archivo "videos.js" en la carpeta principal
+
+  3. Añade un bloque como este al final de la lista:
+     {
+       id: 2,
+       src: "mis_videos/expedicion_mayo.mp4",
+       title: "Expedición de Mayo",
+       description: "Descripción del video...",
+       author: "Nombre del autor",
+       date: "Mayo 2026",
+       poster: "mis_videos/portada.jpg"   ← opcional
+     },
+
+  4. Guarda videos.js y recarga index.html
+     ¡El video aparece en la galería!
+
+CONSEJO:
+  Usa nombres sin espacios ni acentos.
+  ✅ expedicion_mayo.mp4
+  ❌ Expedición de Mayo.mp4
